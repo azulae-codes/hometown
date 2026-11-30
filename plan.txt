@@ -1,0 +1,28 @@
+plan
+ - announcement banner
+ - header no1 (buttons)
+ - header no2 (dropdown)
+ - row with columns 
+    - column 1 (carousel)
+    - column 2 (text content)
+ - textured seperater
+ - image + text content
+    - put darker border on image
+    - bullet points with icons
+- qualiy rated banner
+- why choose us section
+    - rounded corners, solid, bolded keywords with icons
+- gallery for the programs
+    - like the asms gallery i did
+ - image + text content
+    - put darker border on image
+    - bullet points with icons
+
+
+colors:
+ - green #3c7850
+ - yellow #f0c850
+ - blue #50a0f0
+ - gray #141414
+
+ https://www.oakridge-montessori.com
