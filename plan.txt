@@ -17,6 +17,8 @@ plan
  - image + text content
     - put darker border on image
     - bullet points with icons
+flipcard: https://share.google/aimode/Th1si7czgy4FYuGOG
+
 
 
 colors:
