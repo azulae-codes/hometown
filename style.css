@@ -1,5 +1,8 @@
 @import url("https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Sue+Ellen+Francisco&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Short+Stack&display=swap");
+
 * {
   font-family: "Playfair", serif;
 }
@@ -17,15 +20,15 @@
 
 .custom-carousel {
   width: 100%;
-  max-width: 600px;
-  margin: 0 auto;
+  max-width: 100%;
+  margin: 0;
   overflow: hidden;
-  border-radius: 10px;
+  padding: 0;
 }
 
 .custom-carousel-inner {
   display: flex;
-  animation: slide 15s infinite;
+  animation: slide 25s infinite;
 }
 
 .custom-carousel-item {
@@ -36,19 +39,104 @@
   width: 100%;
   height: 400px;
   display: block;
+  object-fit: cover;
 }
 
 @keyframes slide {
-  0% {
+  0%,
+  13% {
     transform: translateX(0);
   }
-  33% {
+  16.6%,
+  30% {
     transform: translateX(-100%);
   }
-  66% {
+  33.3%,
+  46% {
     transform: translateX(-200%);
+  }
+  50%,
+  63% {
+    transform: translateX(-300%);
+  }
+  66.6%,
+  80% {
+    transform: translateX(-400%);
+  }
+  83.3%,
+  96% {
+    transform: translateX(-500%);
   }
   100% {
     transform: translateX(0);
   }
+}
+
+h1 {
+  font-family: "Short Stack", cursive;
+  font-weight: bold;
+  color: #3c7850;
+}
+
+.green-curly {
+  font-family: "Sue Ellen Francisco", serif;
+  font-size: 4rem;
+}
+
+.green {
+  font-size: 5rem;
+  font-family: "Short Stack", cursive;
+}
+
+.blue {
+  color: #50a0f0;
+  font-size: 4rem;
+}
+
+.hero-text {
+  text-align: center;
+  background-color: rgb(221, 230, 235);
+  display: inline-block;
+  padding: 30px;
+  margin: 0;
+  height: 100%;
+}
+p {
+  font-size: 1.3rem;
+  color: #37484b;
+  line-height: 1.5;
+  margin-top: 20px;
+  padding: 0 20px;
+}
+
+.fa-arrow-down {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 5rem;
+  color: #000000;
+  background-color: #f0c850;
+  border-radius: 100%;
+}
+
+.seperator {
+  text-align: center;
+  margin: 20px 0;
+  color: #37484b;
+  background-color: #bcdbc6;
+  height: 200px;
+  padding: 20px;
+  font-size: 4rem;
+  font-weight: bold;
+}
+.seperator {
+  clip-path: shape(
+    from 0 0,
+    vline to calc(100% - 25px),
+    curve to 37.5% calc(100% - 10px) with 25% calc(100% - 12px),
+    smooth to 62.5% calc(100% - 27px),
+    smooth to 100% calc(100% - 25px),
+    vline to 0,
+    hline to 0
+  );
 }
