@@ -176,3 +176,18 @@ p {
   padding: 40px;
   text-align: center;
 }
+
+.yellowimage {
+  height: auto;
+  width: 100%;
+  margin: 0 auto;
+  border-color: #f0c850;
+  border-width: 20px;
+}
+
+.yellow-row {
+  background-color: #e8d7a2;
+  color: #000000;
+  padding: 40px;
+  text-align: center;
+}
